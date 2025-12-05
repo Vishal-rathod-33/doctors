@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DocWeb — Receptionist portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="style.css" rel="stylesheet">
+  <style>
+    body {
+  background: url('onlinedoctor.jpg') no-repeat center center/cover;
+  position: relative;
+}
+
+  </style>
+</head>
+<body data-page="receptionist">
+  <div id="header-placeholder"></div> 
+
+  <main class="container">
+    <section id="login-view" class="login card">
+      <h2>Receptionist Login</h2>
+      <form id="login-form" style="display:grid;gap:12px;margin-top:12px">
+        <input class="input" name="user" placeholder="Username" required>
+        <input class="input" name="pass" type="password" placeholder="Password" required>
+        <button class="btn" type="submit" onclick="showBox">Login</button>
+       
+        <div id="login-status" class="small"></div>
+         <!-- <button class="btn" onclick="addDoc()" >add doctor</button> -->
+      </form>
+       <button class="btn" onclick="addDoc()" >add doctor</button>
+      <div class="small" style="margin-top:8px">Demo: any credentials will log in.</div>
+    </section>
+
+    <section id="dashboard-view" class="dashboard" style="display: none;" >
+      <div class="card">
+        <h2>Availability Dashboard (Terminal)</h2>
+        <p class="small">Use this terminal to update the live status of the selected doctor/clinic.</p>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:12px;align-items:end">
+          <div>
+            <label class="small">Select Doctor</label>
+            <select id="doc-select" class="input"></select>
+          </div>
+          <div id="status-preview" class="small" style="text-align:right"></div>
+        </div>
+
+        <div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn green" data-status="Available">Set Available</button>
+          <button class="btn secondary" data-status="Busy">Set Busy</button>
+          <button class="btn red" data-status="Offline">Set Offline</button>
+        </div>
+      </div>
+ </section>
+ <section id="add-doctor" class="dashboard" style="display: none;">
+      <div class="card" style="margin-top:16px">
+        <h3>Clinic details</h3>
+        <form id="info-form" style="display:grid;gap:12px">
+          <input class="input" name="phone" placeholder="Phone (e.g., +91 ...)" required>
+          <input class="input" name="email" type="email" placeholder="Email" required>
+          <input class="input" name="hours" placeholder="Working hours (e.g., Mon–Sat: 10:00–18:00)" required>
+          <button class="btn" type="submit">Save details</button>
+          <div id="form-status" class="small"></div>
+        </form>
+        <div class="small" style="margin-top:8px">Saved changes update what patients see on listing and profile pages.</div>
+      </div>
+      
+      <div class="card" style="margin-top:16px">
+        <h3>Add New Doctor/Clinic (Simulation)</h3>
+        <p class="small">This feature simulates adding a new doctor to the database, allowing future status updates. All new data is stored locally in your browser.</p>
+        <form id="add-doctor-form" style="display:grid;gap:12px">
+          <input class="input" name="name" placeholder="Doctor's Full Name" required>
+          <input class="input" name="specialty" placeholder="Specialty (e.g., General Physician)" required>
+          <input class="input" name="clinic" placeholder="Clinic/Hospital Name" required>
+          <input class="input" name="city" placeholder="City (e.g., Bengaluru)" required>
+          <input class="input" name="lat" placeholder="Latitude (e.g., 12.97)" required>
+          <input class="input" name="lon" placeholder="Longitude (e.g., 77.59)" required>
+          <button class="btn green" type="submit">Simulate Add Doctor</button>
+          <div id="add-doc-status" class="small"></div>
+        </form>
+      </div>
+     </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">Secure portal for Receptionists</div>
+  </footer>
+<script>
+  function showBox(){
+    document.getElementById("dashboard-view").style.display="block";
+  }
+  function addDoc(){
+    document.getElementById("add-doctor").style.display="block";
+  }
+</script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

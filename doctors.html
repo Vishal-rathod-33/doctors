@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DocWeb — Search doctors</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body data-page="doctors">
+  <div id="header-placeholder"></div> 
+
+  <main class="container">
+    <section class="section">
+      <div class="card">
+        <h2>Find doctors</h2>
+        <div class="listing-controls">
+          <div style="flex:1;min-width:220px">
+            <label class="small">City</label>
+            <select id="city-select" class="input"></select>
+          </div>
+          <div style="align-self:flex-end">
+            <a class="btn secondary" href="./doctors.html">Reset filters</a>
+          </div>
+        </div>
+        <div id="listing" class="grid cols-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">Real-time statuses are updated by clinics</div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

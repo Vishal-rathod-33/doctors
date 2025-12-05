@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DocWeb — Real-time doctor availability</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="style.css" rel="stylesheet">
+</head>
+
+
+<body data-page="home">
+  <div id="header-placeholder"></div> 
+
+  <main class="container">
+    <section class="hero glass-card"> 
+      <div>
+        <h1>Find Doctors with Real-time Availability</h1>
+        <p>DocWeb helps you discover nearby clinics and see live status updates from reception desks — Available, Busy, or Offline.</p>
+        <form id="home-search" class="searchbar">
+          <input class="input" name="city" placeholder="Search by city (e.g., Bengaluru)" aria-label="City">
+          <button class="btn" type="submit">Search doctors</button>
+        </form>
+        <div style="margin-top:10px" class="small">Tip: Try Bengaluru to see sample data.</div>
+      </div>
+      <div class="card" style="background:linear-gradient(135deg,#e0f7ff, #e9fbf2)">
+        <div class="row" style="align-items:center">
+          <img src="logo.png" alt="Medical illustration" class="avatar" style="width:100px;height:100px">
+          <div>
+            <div class="title">Live status from clinics</div>
+            <div class="small">Receptionists update availability directly from the portal.</div>
+          </div>
+        </div>
+        <div style="margin-top:16px">
+          <span class="badge green">Available</span>
+          <span class="badge yellow">Busy</span>
+          <span class="badge red">Offline</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="glass-card"> 
+        <h2>About DocWeb</h2>
+        <p>DocWeb is a friendly, modern platform to help patients find the right doctor fast. Filter by city, view detailed profiles, and check live availability updated by clinics.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="glass-card">
+        <h2>Contact</h2>
+        <p>If you have any Questions, feedback or need support, feel free to reach out.</p>
+        <div>
+          <div style="margin-top: 20px; line-height: 32px;">
+
+      <p>
+        <img src="C:/DOCWEB/email(1).webp" style="width:20px;vertical-align:middle;margin-right:8px;">
+        <strong>Email:</strong> maheshmmarka@gmail.com
+      </p>
+
+      <p>
+        <img src="C:/DOCWEB/OIP.webp" style="width:20px;vertical-align:middle;margin-right:8px;">
+        <strong>Phone:</strong> +91 7022366817
+      </p>
+
+      <p>
+        <img src="C:/DOCWEB/location.webp" style="width:20px;vertical-align:middle;margin-right:8px;">
+        <strong>Location:</strong> Chitaguppa, Karnataka
+      </p>
+
+    </div>
+
+    <form class="contact-form" style="margin-top: 20px;">
+      <input class="input" type="text" placeholder="Your Name" required>
+      <input class="input" type="email" placeholder="Your Email" required>
+      <textarea class="input" placeholder="Your Message" rows="4" required></textarea>
+      <button class="btn green" type="submit">Send Message</button>
+    </form>
+
+  </div>
+</section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© DocWeb2025 - All rights reserved</div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
